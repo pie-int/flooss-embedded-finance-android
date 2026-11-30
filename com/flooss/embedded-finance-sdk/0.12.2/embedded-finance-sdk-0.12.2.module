@@ -1,0 +1,201 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.flooss",
+    "module": "embedded-finance-sdk",
+    "version": "0.12.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "embedded-finance-sdk-0.12.2.aar",
+          "url": "embedded-finance-sdk-0.12.2.aar",
+          "size": 2297284,
+          "sha512": "cfca43d35b490917581dfc0a5e51ff8941be7d6a2fa68e841182d0879600a59c1f7dec80b61aa4beb02229a3ee45d2d30cfcbf83afda1f1e84c7c53c650d8228",
+          "sha256": "8ee37c95093467ab910917fb6f99cac181185c49f638d18a631a543353990907",
+          "sha1": "9c7b22c32017f255178d1b96bbf5acd2b45b955f",
+          "md5": "5a6f067be27e427240aa1c79383b1d52"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.6.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.6.2"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-ktx",
+          "version": {
+            "requires": "2.8.4"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.3.2"
+          }
+        },
+        {
+          "group": "androidx.cardview",
+          "module": "cardview",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment-ktx",
+          "version": {
+            "requires": "1.8.5"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "embedded-finance-sdk-0.12.2.aar",
+          "url": "embedded-finance-sdk-0.12.2.aar",
+          "size": 2297284,
+          "sha512": "cfca43d35b490917581dfc0a5e51ff8941be7d6a2fa68e841182d0879600a59c1f7dec80b61aa4beb02229a3ee45d2d30cfcbf83afda1f1e84c7c53c650d8228",
+          "sha256": "8ee37c95093467ab910917fb6f99cac181185c49f638d18a631a543353990907",
+          "sha1": "9c7b22c32017f255178d1b96bbf5acd2b45b955f",
+          "md5": "5a6f067be27e427240aa1c79383b1d52"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "embedded-finance-sdk-0.12.2-sources.jar",
+          "url": "embedded-finance-sdk-0.12.2-sources.jar",
+          "size": 234221,
+          "sha512": "52098f66ce2de96824659ab5ecbc17b760681fcd19cd35ee4b855a4b85c45a3b125edb3b61adfc48dc1ed0faacef34ecf76e36f246cfe0a63b51cb85fa446213",
+          "sha256": "e13ac5930fe9efc05fc57259b39f32bf920c3655dfad10cce7f17e424d341408",
+          "sha1": "ee9b016fdf79114b5d6528ef3600d57e92e20f3c",
+          "md5": "c1d63bd35f939bf32189390d196d7d97"
+        }
+      ]
+    }
+  ]
+}
